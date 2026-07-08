@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thorough Code Review"
+  short_description: "Find dead code and awkward complexity"
+  default_prompt: "Use $thorough-code-review to review this branch for unused variables, fields, functions, arguments, dead code, over-defensive validation, and changes that add awkward complexity instead of fitting the current design."

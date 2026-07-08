@@ -1,0 +1,4 @@
+interface:
+  display_name: "Improve Comments"
+  short_description: "Write clearer, useful code comments"
+  default_prompt: "Use $improve-comments to improve this code comment."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Debug Bug"
+  short_description: "Add disposable probes for unclear bugs"
+  default_prompt: "Use $debug-bug to investigate this unclear bug and add disposable logging if needed."
+policy:
+  allow_implicit_invocation: false

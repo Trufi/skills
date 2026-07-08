@@ -1,0 +1,4 @@
+interface:
+  display_name: "Address Review Feedback"
+  short_description: "Prioritize and fix review comments"
+  default_prompt: "Use $address-review-feedback to analyze review feedback, prioritize it, fix necessary items, and validate the code without committing, pushing, or posting PR comments unless explicitly requested."
