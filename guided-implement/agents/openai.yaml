@@ -1,4 +1,0 @@
-interface:
-  display_name: "Guided Implement"
-  short_description: "Implement task-by-task with checkpoints"
-  default_prompt: "Use $guided-implement to implement this issue task-by-task with walkthrough checkpoints."

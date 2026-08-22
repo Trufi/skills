@@ -1,0 +1,4 @@
+interface:
+  display_name: "Add First-Reader Comments"
+  short_description: "Add architectural comments for first-time readers"
+  default_prompt: "Use $add-first-reader-comments to review this branch and add comments that help first-time readers understand its architecture."

@@ -9,8 +9,13 @@ Use this skill to draft or revise code comments. The goal is not “more comment
 
 ## Workflow
 
-1. Identify the comment's job.
-   Decide whether it explains a product rule, invariant, trigger, edge case, workaround, ordering constraint, or “why here” placement. If it only repeats the code, delete or avoid it.
+1. Identify the comment's subject and job.
+   Name the concrete mechanism being explained: a function, subscription, state transition, event handler, invariant, or other nearby code entity. Then decide whether the comment explains a product rule, trigger, edge case, workaround, ordering constraint, or “why here” placement. If it only repeats the code, delete or avoid it.
+
+   Read the comment together with only the declaration or statement that follows it. The reader should be able to answer:
+   - what code entity the comment is about;
+   - who invokes or triggers it;
+   - what decision or responsibility it owns.
 
 2. Find the smallest useful structure.
    Prefer this order when it fits:
@@ -35,7 +40,7 @@ Use this skill to draft or revise code comments. The goal is not “more comment
 5. Prune.
    Remove sentences that do not change behavior for the reader. A good comment should make a future edit safer, not merely make the code sound documented.
 
-Completion criterion: the final comment explains every non-obvious behavior that could prevent a future bug, while containing no sentence that merely narrates visible code.
+Completion criterion: the final comment has an identifiable subject, explains every non-obvious behavior that could prevent a future bug, and contains no sentence that merely narrates visible code.
 
 ## Comment Shapes
 
