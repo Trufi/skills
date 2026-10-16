@@ -1,0 +1,6 @@
+interface:
+  display_name: "Autopilot Reflect"
+  short_description: "Reflect on a completed Autopilot run"
+  default_prompt: "Use $autopilot-reflect to analyze the most recent Autopilot run and propose evidence-backed process improvements."
+policy:
+  allow_implicit_invocation: false

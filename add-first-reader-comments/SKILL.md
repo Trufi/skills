@@ -47,7 +47,7 @@ Completion criterion: every retained candidate has an unambiguous placement and 
 
 ### 4. Draft or report
 
-Use `$improve-comments` for every retained candidate.
+Use the `improve-comments` skill for every retained candidate.
 
 Write about the merged system rather than the history of the change. Place each comment at the narrowest declaration or block that owns the explanation.
 

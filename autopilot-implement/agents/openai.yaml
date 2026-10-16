@@ -1,0 +1,6 @@
+interface:
+  display_name: "Autopilot Implement"
+  short_description: "Run implementation without human checkpoints"
+  default_prompt: "Use $autopilot-implement to complete the requested implementation autonomously."
+policy:
+  allow_implicit_invocation: false

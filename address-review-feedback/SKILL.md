@@ -1,6 +1,6 @@
 ---
 name: address-review-feedback
-description: Analyze and address code review feedback from pasted comments or a GitHub PR link. Use when the user asks Codex to handle review comments, address reviewer feedback, fix PR review findings, triage review suggestions, or decide which comments are must-fix, should-fix, or won't-fix. Prioritize feedback, validate whether each item applies, make scoped fixes when necessary, and run relevant checks without committing, pushing, or posting PR comments unless the user explicitly asks otherwise.
+description: Analyze and address code review feedback from pasted comments or a GitHub PR link. Use when the user asks you to handle review comments, address reviewer feedback, fix PR review findings, triage review suggestions, or decide which comments are must-fix, should-fix, or won't-fix. Prioritize feedback, validate whether each item applies, make scoped fixes when necessary, and run relevant checks without committing, pushing, or posting PR comments unless the user explicitly asks otherwise.
 ---
 
 # Address Review Feedback

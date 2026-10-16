@@ -1,6 +1,6 @@
 ---
 name: thorough-code-review
-description: Thorough code review for branch diffs with a strict zero-dead-code, low-ceremony, and good-fit design focus. Use when the user asks for a review, thorough review, dead-code review, simplification review, complexity review, refactor-fit review, or wants Codex to inspect changes for unused variables, fields, functions, arguments, exports, types, stale tests, redundant helpers, over-defensive validation, wrapper helpers, awkward minimal patches, leftover debug code, or unreachable branches before merge.
+description: Thorough code review for branch diffs with a strict zero-dead-code, low-ceremony, and good-fit design focus. Use when the user asks for a review, thorough review, dead-code review, simplification review, complexity review, refactor-fit review, or wants you to inspect changes for unused variables, fields, functions, arguments, exports, types, stale tests, redundant helpers, over-defensive validation, wrapper helpers, awkward minimal patches, leftover debug code, or unreachable branches before merge.
 ---
 
 # Thorough Code Review

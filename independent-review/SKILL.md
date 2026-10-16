@@ -22,7 +22,7 @@ Infer omitted details from the current conversation:
 
 Every invocation creates new reviewer agents. For `again` or a repeated invocation, have the new reviewer form its own assessment before considering earlier reviews, then examine any remaining uncertainty or disputed findings.
 
-Use implementation mode for a targeted second opinion on the solution. Use `$thorough-code-review` when the user asks for an exhaustive branch-wide diff review.
+Use implementation mode for a targeted second opinion on the solution. Use the `thorough-code-review` skill when the user asks for an exhaustive branch-wide diff review.
 
 ## Dispatch
 
